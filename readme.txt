@@ -9,7 +9,7 @@ Contributors:      johnjamesjacoby
 Tags:              user, profile, activity, log
 Requires PHP:      7.4
 Requires at least: 6.4
-Tested up to:      7.1
+Tested up to:      7.2
 Stable tag:        2.3.2
 
 Log, sort, and filter user activity in WordPress.
