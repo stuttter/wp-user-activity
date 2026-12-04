@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.3 (2026-12-04)
+
+- Declare compatibility with WordPress 7.2.
+
 ## 2.3.2 (2026-10-16)
 
 - Use the site timezone when selecting activity for retention cleanup

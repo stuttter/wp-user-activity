@@ -11,7 +11,7 @@
  * Text Domain:       wp-user-activity
  * Requires at least: 6.4
  * Requires PHP:      7.4
- * Version:           2.3.2
+ * Version:           2.3.3
  */
 
 // Exit if accessed directly

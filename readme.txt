@@ -10,7 +10,7 @@ Tags:              user, profile, activity, log
 Requires PHP:      7.4
 Requires at least: 6.4
 Tested up to:      7.2
-Stable tag:        2.3.2
+Stable tag:        2.3.3
 
 Log, sort, and filter user activity in WordPress.
 
@@ -107,6 +107,9 @@ No. All of the WordPress core database tables remain untouched.
 * Development: https://github.com/stuttter/wp-user-activity/discussions
 
 == Changelog ==
+
+= [2.3.3] - 2026-12-04 =
+* Declare compatibility with WordPress 7.2.
 
 = [2.3.2] - 2026-10-16 =
 * Use the site timezone when selecting activity for retention cleanup
